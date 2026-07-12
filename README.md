@@ -1,16 +1,55 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Braulio Aguirre
 
-<!--
-**braulioaguirre/braulioaguirre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería en Diseño de Software y Redes.
 
-Here are some ideas to get you started:
+💻 Actualmente me especializo en el desarrollo de aplicaciones con Python y en la automatización de procesos para empresas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mi objetivo es convertirme en Desarrollador Backend y crear software que resuelva problemas reales.
+
+---
+
+## 🚀 Tecnologías
+
+- Python
+- Tkinter
+- OpenPyXL
+- Git
+- GitHub
+
+Actualmente aprendiendo:
+
+- SQL
+- FastAPI
+- Docker
+
+---
+
+## 📂 Proyectos
+
+🔹 Limpiador de Excel (En desarrollo)
+
+Aplicación de escritorio desarrollada en Python para eliminar registros duplicados y procesar archivos Excel mediante una interfaz gráfica.
+
+---
+
+🔹 Sistema para Consultorio (Próximamente)
+
+Sistema para la administración de pacientes, citas y expedientes médicos.
+
+---
+
+## 🎯 Objetivos 2026
+
+- Conseguir mi primer empleo como Desarrollador Python.
+- Desarrollar un portafolio profesional.
+- Obtener experiencia como freelancer.
+- Aprender Backend con FastAPI.
+- Dominar SQL y Docker.
+
+---
+
+## 📫 Contacto
+
+📧 braulioaguirre1234@gmail.com
+        
+LinkedIn (Próximamente)      
